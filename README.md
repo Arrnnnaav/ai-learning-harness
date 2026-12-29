@@ -147,7 +147,7 @@ lib/store.js       Local JSON persistence (Electron userData, ~/.ai-learning-har
                      or AI_LEARNING_HARNESS_DATA_DIR override — tests use this to avoid
                      touching your real data)
 public/            Frontend (vanilla JS, no build step)
-test/              Self-check tests (`npm test`)
+test/              Self-check tests (`npm test`, 15 tests)
 ```
 
 ## Related work
